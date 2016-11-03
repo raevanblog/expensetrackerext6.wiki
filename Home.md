@@ -6,7 +6,7 @@ This tool will generate monthly and yearly reports triggered to user based on th
 
 # Developers
 1. Shyam Natarajan [(Linked-IN)](https://in.linkedin.com/in/shyam-natarajan-33b10421) [(GitHub)](https://github.com/raevanblog)
-2. Shri Priya S
+2. Shri Priya S [(Linked-IN)](https://in.linkedin.com/in/shri-priya-s-a6a90714)
 
 # Blog
 * [Raevan Blog](https://raevanblog.blogspot.in/)
