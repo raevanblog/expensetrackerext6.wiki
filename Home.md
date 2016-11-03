@@ -5,5 +5,5 @@ Expense Tracker is a open source web application developed using EXT-JS version 
 This tool will generate monthly and yearly reports triggered to user based on the expenses they have recorded. Reports are generated using [Dynamic Reports](http://dynamicreports.org/), thanks to this wonderful reporting tool.
 
 # Developers
-1. Shyam Natarajan
+1. Shyam Natarajan [(->)](https://github.com/raevanblog)
 2. Shri Priya S
