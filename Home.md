@@ -30,7 +30,7 @@ This tool will generate monthly and yearly reports triggered to user based on th
 * ### expensetracker-util
   Utility module will have the Utility API's for processing XML, JSON, sending email etc.
 
-  
+  ![Architecture](https://s18.postimg.org/e02oyicgp/diag.png)
 
   
 
