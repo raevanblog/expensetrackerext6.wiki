@@ -12,7 +12,7 @@ This tool will generate monthly and yearly reports triggered to user based on th
 * [Raevan Blog](https://raevanblog.blogspot.in/)
 
 # Project Modules
-* expensetrackerweb
+* ### expensetrackerweb
   Web module containing the EXT-JS framework and the UI pages.
 
 * ### expensetracker-core
