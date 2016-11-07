@@ -15,19 +15,19 @@ This tool will generate monthly and yearly reports triggered to user based on th
 * expensetrackerweb
   Web module containing the EXT-JS framework and the UI pages.
 
-* ## expensetracker-core
+* ### expensetracker-core
   Core module containing the webservice and other core components.
 
-* ## expensetracker-db-connector
+* ### expensetracker-db-connector
   Database connector module which will make use of mybatis framework to talk to the database.
 
-* ## expensetracker-common
+* ### expensetracker-common
   Common module containing the common components used by the application like entities.
 
-* ## expensetracker-reports
+* ### expensetracker-reports
   Reporting module will generate the reports using Dynamic Reports.
 
-* ## expensetracker-util
+* ### expensetracker-util
   Utility module will have the Utility API's for processing XML, JSON, sending email etc.
 
   
