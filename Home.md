@@ -1,8 +1,8 @@
 # Expense Tracker
 
-Expense Tracker is a open source web application developed using EXT-JS version 6. This application provides the UI to track your daily expenses based on the income for the month and enable us to improve our spending trend.
+Expense Tracker is a open source web application developed using EXT-JS 6. This application provides the UI to track daily expenses, generate expense reports, review spending trend etc.
 
-This tool will generate monthly and yearly reports for the user based on the expenses they have recorded. Reports are generated using [Dynamic Reports](http://dynamicreports.org/), thanks to this wonderful reporting tool.
+This tool will generate monthly and yearly reports for the user based on the expenses they have recorded. Reports are generated using [Dynamic Reports](http://dynamicreports.org/).
 
 # Developers
 1. Shyam Natarajan [(Linked-IN)](https://in.linkedin.com/in/shyam-natarajan-33b10421) [(GitHub)](https://github.com/raevanblog)
@@ -13,13 +13,13 @@ This tool will generate monthly and yearly reports for the user based on the exp
 
 # Project Modules
 * ### expensetrackerweb
-  Web module containing the EXT-JS framework and the UI pages.
+  Web module provides the rich UI for Expense Tracker application. UI is developed using EXT-JS 6.
 
 * ### expensetracker-core
-  Core module containing the webservice and other core components.
+  Core module provides the core components to process the expense. 
 
 * ### expensetracker-db-connector
-  Database connector module which will make use of mybatis framework for communicating with database.
+  Database connector module will make use of MyBatis framework to communicate with database.
 
 * ### expensetracker-common
   Common module will provide the entities and common interfaces that are used for implementing the Expense Tracker  services
