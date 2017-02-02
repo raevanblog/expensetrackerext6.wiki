@@ -19,10 +19,10 @@ This tool will generate monthly and yearly reports for the user based on the exp
   Core module containing the webservice and other core components.
 
 * ### expensetracker-db-connector
-  Database connector module which will make use of mybatis framework to talk to the database.
+  Database connector module which will make use of mybatis framework for communicating with database.
 
 * ### expensetracker-common
-  Common module containing the common components used by the application like entities.
+  Common module will provide the entities and common interfaces that are used for implementing the Expense Tracker  services
 
 * ### expensetracker-reports
   Reporting module will generate the reports using Dynamic Reports.
