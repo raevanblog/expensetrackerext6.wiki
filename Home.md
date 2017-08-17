@@ -1,6 +1,6 @@
 # Expense Tracker
 
-Expense Tracker is a open source web application developed using EXT-JS 6. This application provides the UI to track daily expenses, generate expense reports, review spending trend etc.
+Expense Tracker is a open source web application developed using EXT-JS 6. This application will help tracking daily expenses, generate expense reports, review spending trend and see price graph for a commodity.
 
 This tool will generate monthly and yearly reports for the user based on the expenses they have recorded. Reports are generated using [Dynamic Reports](http://dynamicreports.org/).
 
